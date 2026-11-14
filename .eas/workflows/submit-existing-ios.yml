@@ -1,0 +1,9 @@
+name: Upload completed Spud iOS build
+
+jobs:
+  submit_ios:
+    name: Upload existing iOS build for TestFlight
+    type: submit
+    params:
+      build_id: 838423e2-9c83-4819-bcb2-65e2573d3fe8
+      profile: production
