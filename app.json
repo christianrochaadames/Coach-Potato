@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "bc31d5b4-2663-48ac-8ba0-1dc22c618d1f"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.couchpotato.ios"
+    },
+    "name": "Spud",
+    "owner": "chrisrianrochaadames",
+    "slug": "coach-potato",
+    "version": "1.0.0"
+  }
+}
